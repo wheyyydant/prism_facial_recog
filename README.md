@@ -2,6 +2,9 @@
 
 An interactive academic tool for low-rank facial manifold reconstruction, subspace energy compaction, and alignment sensitivity analysis using Principal Component Analysis (PCA).
 
+Live Demonstration:
+https://wheyyydant-prism-facial-recog-frontend-demo-eigenfaces-qvry5y.streamlit.app/
+
 ## Overview
 
 The standard formulation of Principal Component Analysis on image data operates on high-dimensional vectors. For an image of size 64x64 pixels, each face is represented as a vector in R^4096. Calculating the sample covariance matrix directly would require computing an N by N matrix (4096 by 4096), which demands significant computational resources.
